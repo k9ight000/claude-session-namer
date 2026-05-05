@@ -1,0 +1,8 @@
+*.jsonl
+session-titles.json
+settings.json
+settings.local.json
+__pycache__/
+*.pyc
+.env
+
