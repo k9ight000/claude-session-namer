@@ -1,13 +1,13 @@
-# Claude Session Titler
+# Claude Session Namer / 会话命名师
 
-Claude Session Titler is a Claude Code skill for generating and managing local session titles. It reads a local Claude Code session JSONL file, extracts the first few user messages, asks the configured LLM API for a short Chinese title, and stores the result in a local `session-titles.json` sidecar file.
+Claude Session Namer is a Claude Code skill for generating and managing local session names. It reads a local Claude Code session JSONL file, extracts the first few user messages, asks the configured LLM API for a short Chinese title, and stores the result in a local `session-titles.json` sidecar file.
 
-Claude Session Titler 是一个 Claude Code 技能，用于生成和管理本地会话标题。它会读取本地 Claude Code 会话 JSONL 文件，提取前几条用户消息，请当前配置的 LLM API 生成一个简短中文标题，并把结果保存到本地 `session-titles.json` 侧车文件中。
+会话命名师是一个 Claude Code 技能，用于生成和管理本地会话名称。它会读取本地 Claude Code 会话 JSONL 文件，提取前几条用户消息，请当前配置的 LLM API 生成一个简短中文标题，并把结果保存到本地 `session-titles.json` 侧车文件中。
 
 ## Layout
 
 ```text
-session-titler/
+session-namer/
   SKILL.md
   scripts/
     rename-session.py
@@ -15,16 +15,16 @@ session-titler/
 
 ## Install
 
-Copy the `session-titler/` directory into your Claude Code skills directory:
+Copy the `session-namer/` directory into your Claude Code skills directory:
 
 ```powershell
-Copy-Item -Recurse -Force ".\session-titler" "$HOME\.claude\skills\session-titler"
+Copy-Item -Recurse -Force ".\session-namer" "$HOME\.claude\skills\session-namer"
 ```
 
-安装时，把 `session-titler/` 目录复制到 Claude Code 的 skills 目录：
+安装时，把 `session-namer/` 目录复制到 Claude Code 的 skills 目录：
 
 ```powershell
-Copy-Item -Recurse -Force ".\session-titler" "$HOME\.claude\skills\session-titler"
+Copy-Item -Recurse -Force ".\session-namer" "$HOME\.claude\skills\session-namer"
 ```
 
 ## Usage

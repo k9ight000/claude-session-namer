@@ -1,9 +1,9 @@
 ---
-name: session-titler
-description: "Manage Claude Code session titles — /title to auto-generate, /title list to view, /title <id> <title> to set manually."
+name: session-namer
+description: "Claude Session Namer / 会话命名师 — manage Claude Code session titles with /title, /title list, and manual naming."
 ---
 
-# Claude Session Titler (/title)
+# Claude Session Namer / 会话命名师 (/title)
 
 When the user invokes `/title` (with optional arguments), run the title management script.
 
